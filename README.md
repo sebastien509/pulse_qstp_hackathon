@@ -1,6 +1,3 @@
-Certainly! Below is the **complete markdown file** as you requested – no code fences around the whole document, just pure markdown that you can save as `README.md` or any `.md` file.
-
----
 
 # Pulse by QSTP – Founder Intelligence Demo
 
@@ -210,8 +207,6 @@ __pycache__/
 
 ---
 
-**Happy building!** 🚀
+**Pulse!** 🚀
 
 ---
-
-Now you can copy the entire text above, save it as `README.md` (or any `.md` file), and it will render as a proper markdown document. No extra code fences around the whole content.
