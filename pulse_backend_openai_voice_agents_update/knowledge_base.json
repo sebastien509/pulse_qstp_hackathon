@@ -1,0 +1,50 @@
+{
+  "departments": [
+    {
+      "id": "bd",
+      "name": "Business Development",
+      "triggers": ["partnership", "pilot", "customer intro", "municipal", "enterprise", "stakeholder", "sales"],
+      "resources": ["Partnership brief template", "Pilot conversion checklist", "Enterprise intro request email"],
+      "default_action": "Prepare a one-page partnership brief and request a BD support call."
+    },
+    {
+      "id": "legal",
+      "name": "Legal / Compliance",
+      "triggers": ["contract", "mou", "agreement", "license", "compliance", "data privacy", "incorporation"],
+      "resources": ["MOU review request", "Commercial agreement checklist", "Data privacy readiness checklist"],
+      "default_action": "Prepare contract context and request legal review."
+    },
+    {
+      "id": "grants",
+      "name": "Funding & Grants",
+      "triggers": ["funding", "grant", "runway", "cash", "investment", "subsidy"],
+      "resources": ["Grant readiness checklist", "Investor update template", "Runway planning worksheet"],
+      "default_action": "Generate a grant readiness snapshot and review funding options."
+    },
+    {
+      "id": "impact",
+      "name": "Impact & QNV2030 Reporting",
+      "triggers": ["jobs", "underserved", "vulnerable", "emissions", "water", "economic empowerment", "environment"],
+      "resources": ["Impact snapshot template", "QNV2030 alignment note", "Sector impact definitions"],
+      "default_action": "Generate an impact snapshot for review by the incubation team."
+    },
+    {
+      "id": "talent",
+      "name": "Talent & Hiring",
+      "triggers": ["hiring", "intern", "team", "recruit", "role", "headcount"],
+      "resources": ["Hiring plan template", "Role scorecard", "Internship support request"],
+      "default_action": "Clarify the role gap and request talent support."
+    }
+  ],
+  "badge_rules": [
+    {"id":"first_revenue", "name":"First Revenue Signal", "category":"revenue", "trigger":"weekly_revenue > 0", "description":"You turned progress into paid validation."},
+    {"id":"paid_pilot", "name":"Paid Pilot Closed", "category":"traction", "trigger":"pocs_signed > 0 AND weekly_revenue > 0", "description":"A customer committed value to test your solution."},
+    {"id":"team_growth", "name":"Team Momentum", "category":"team", "trigger":"hires_this_week > 0", "description":"You expanded capacity this week."},
+    {"id":"impact_water", "name":"Water Impact Signal", "category":"impact", "trigger":"safe_water_liters_provided > 0", "description":"Your work created measurable water-related impact."},
+    {"id":"calm_clarity", "name":"Calm Clarity", "category":"wellbeing", "trigger":"session_completed AND stress_score decreased_or_reflected", "description":"You paused, reflected, and converted pressure into clarity."}
+  ],
+  "session_policy": {
+    "privacy": "QSTP sees structured support signals and operational insights, not private raw emotional details unless explicit consent is enabled.",
+    "wellbeing_safety": "Use supportive operational wellbeing language. Do not diagnose or imply medical assessment."
+  }
+}

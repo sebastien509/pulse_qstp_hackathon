@@ -1,0 +1,38 @@
+{
+  "departments": [
+    {"id":"bd","name":"Business Development","email":"bd-support@qstp.qa","triggers":["partnership","pilot","municipal","stakeholder","enterprise","customer intro"],"actions":["book_bd_call","send_partnership_brief_template","generate_intro_email"]},
+    {"id":"incubation","name":"Incubation Team","email":"incubation@qstp.qa","triggers":["weekly update","impact","progress","risk","founder support"],"actions":["generate_internal_memo","book_founder_checkin","prepare_progress_report"]},
+    {"id":"legal","name":"Legal / Compliance","email":"legal-support@qstp.qa","triggers":["contract","agreement","mou","ip","patent","compliance"],"actions":["send_legal_template","book_legal_call"]},
+    {"id":"funding","name":"Funding & Grants","email":"funding@qstp.qa","triggers":["funding","grant","runway","investor","subsidy"],"actions":["generate_investor_update","send_grant_template"]},
+    {"id":"talent","name":"Talent / Hiring","email":"talent@qstp.qa","triggers":["hire","intern","headcount","team","recruiting"],"actions":["connect_talent_pool","book_hiring_support"]},
+    {"id":"impact","name":"Impact & QNV2030","email":"impact@qstp.qa","triggers":["jobs created","underserved","water","emissions","environment","economic empowerment","community"],"actions":["generate_impact_snapshot","submit_qnv_alignment_note"]}
+  ],
+  "badge_rules": [
+    {"id":"first_revenue","name":"First Revenue Signal","category":"revenue","trigger":"weekly_revenue > 0","tone":"celebrate","description":"You turned progress into paid validation."},
+    {"id":"paid_pilot","name":"Paid Pilot Closed","category":"traction","trigger":"pocs_signed >= 1 and weekly_revenue > 0","tone":"celebrate","description":"A real customer committed to testing the solution."},
+    {"id":"team_growth","name":"Team Growth","category":"team","trigger":"hires_this_week > 0","tone":"warm","description":"You expanded execution capacity this week."},
+    {"id":"impact_water","name":"Water Impact Signal","category":"impact","trigger":"safe_water_liters_provided > 0","tone":"inspire","description":"Your work created a measurable water-access or monitoring signal."},
+    {"id":"qnv_aligned","name":"QNV2030 Alignment","category":"impact","trigger":"qnv2030_alignment_score >= 80","tone":"inspire","description":"Your work aligns strongly with national innovation and impact priorities."},
+    {"id":"calm_execution","name":"Calm Execution","category":"wellbeing","trigger":"stress_score <= 55 and confidence_score >= 70","tone":"calm","description":"You are moving with clarity while keeping pressure manageable."},
+    {"id":"resilience_week","name":"Resilience Week","category":"wellbeing","trigger":"stress_score > 55 and momentum_score >= 70","tone":"supportive","description":"You pushed meaningful progress through pressure."},
+    {"id":"support_ready","name":"Support-Ready","category":"program","trigger":"support_urgency_score >= 70","tone":"focused","description":"You gave QSTP enough clarity to route useful support."},
+    {"id":"reflection_streak","name":"Reflection Streak","category":"wellbeing","trigger":"checkin_streak >= 3","tone":"celebrate","description":"You are building a consistent founder reflection rhythm."}
+  ],
+  "deck_templates": [
+    {"id":"investor","name":"Investor-Focused Deck","sections":["Problem","Solution","Market","Traction","Business Model","Impact","Team","Ask","Roadmap"]},
+    {"id":"product","name":"Product Deck","sections":["Vision","User Problem","Product Flow","Architecture","Differentiation","Use Cases","Roadmap","Demo Plan"]},
+    {"id":"impact","name":"Impact & QNV2030 Deck","sections":["Mission","Priority Sector Alignment","Social Impact","Economic Impact","Environmental Impact","Evidence","Next Support Needed"]},
+    {"id":"qstp_progress","name":"QSTP Progress Deck","sections":["Weekly Snapshot","KPIs","Risks","Support Needs","QSTP Actions","Next Milestones"]}
+  ],
+  
+  "session_policy": {
+    "privacy": "QSTP sees structured support signals and operational insights, not private raw emotional details unless explicit consent is enabled.",
+    "wellbeing_safety": "Use supportive operational wellbeing language. Do not diagnose or imply medical assessment."
+  }
+  
+}
+
+  
+
+
+

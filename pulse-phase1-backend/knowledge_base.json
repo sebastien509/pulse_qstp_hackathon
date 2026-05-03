@@ -1,0 +1,5 @@
+[
+  {"id":"qstp_bd_intro","category":"partnerships","department":"Business Development","title":"Business Development Introduction Support","triggers":["partnership","intro","pilot","municipal","enterprise","stakeholder"],"description":"Support founders who need access to strategic partners, pilots, or institutional stakeholders.","recommended_action":"Prepare a one-page brief and request a BD introduction.","template_type":"email"},
+  {"id":"impact_reporting","category":"impact","department":"Incubation Team","title":"Impact Reporting Support","triggers":["jobs created","underserved","emissions","water","economic empowerment"],"description":"Converts founder-reported impact into QSTP impact reporting.","recommended_action":"Generate an impact snapshot for review.","template_type":"report"},
+  {"id":"legal_docs","category":"legal","department":"Legal / Compliance","title":"Legal Documentation Support","triggers":["contract","agreement","MOU","license","compliance"],"description":"Routes founders to legal templates or support for commercial agreements.","recommended_action":"Generate legal support request email.","template_type":"email"}
+]

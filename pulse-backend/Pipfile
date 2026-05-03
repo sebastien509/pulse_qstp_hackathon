@@ -1,0 +1,19 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+fastapi = "==0.115.6"
+uvicorn = {extras = ["standard"], version = "==0.34.0"}
+python-dotenv = "==1.0.1"
+openai = "==1.59.6"
+pydantic = "==2.10.4"
+sqlalchemy = "==2.0.36"
+python-multipart = "==0.0.20"
+reportlab = "==4.2.5"
+
+[dev-packages]
+
+[requires]
+python_version = "3.11"

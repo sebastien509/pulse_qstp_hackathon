@@ -1,0 +1,68 @@
+[
+  {
+    "id": "qstp_bd_intro",
+    "category": "partnerships",
+    "department": "Business Development",
+    "title": "Business Development Introduction Support",
+    "triggers": ["partnership", "intro", "pilot", "municipal", "enterprise", "stakeholder", "client"],
+    "description": "Routes startups needing strategic introductions, enterprise pilots, institutional stakeholders, or partner discovery.",
+    "recommended_action": "Prepare a one-page partnership brief and request a BD introduction.",
+    "template_type": "email",
+    "default_recipient": "bd-support@qstp.qa"
+  },
+  {
+    "id": "impact_reporting",
+    "category": "impact",
+    "department": "Incubation Team",
+    "title": "Impact Reporting Support",
+    "triggers": ["jobs created", "underserved", "emissions", "water", "economic empowerment", "vulnerable", "safe water", "trees"],
+    "description": "Converts founder-reported impact into QSTP-ready social, economic, environmental, and QNV2030-aligned snapshots.",
+    "recommended_action": "Generate an impact snapshot and submit it to the incubation team.",
+    "template_type": "report",
+    "default_recipient": "incubation@qstp.qa"
+  },
+  {
+    "id": "legal_pilot_docs",
+    "category": "legal",
+    "department": "Legal / Compliance",
+    "title": "Pilot Agreement and Legal Documentation Support",
+    "triggers": ["contract", "agreement", "mou", "license", "compliance", "pilot agreement"],
+    "description": "Routes founders to legal templates or support for pilots, customer agreements, MOUs, licensing, and compliance issues.",
+    "recommended_action": "Generate a legal support request with the current startup context.",
+    "template_type": "email",
+    "default_recipient": "legal-support@qstp.qa"
+  },
+  {
+    "id": "funding_grants",
+    "category": "funding",
+    "department": "Finance / Grants",
+    "title": "Grant, Subsidy, and Funding Readiness Support",
+    "triggers": ["funding", "grant", "subsidy", "runway", "cash", "investor", "raise"],
+    "description": "Helps founders prepare funding documents, subsidy requests, runway snapshots, and investor-readiness summaries.",
+    "recommended_action": "Generate a funding readiness snapshot and book finance/grants office hours.",
+    "template_type": "booking",
+    "default_recipient": "grants@qstp.qa"
+  },
+  {
+    "id": "wellbeing_support",
+    "category": "wellbeing",
+    "department": "Founder Support / Mentorship",
+    "title": "Founder Capacity and Mentorship Support",
+    "triggers": ["stretched", "overloaded", "heavy", "unclear", "burnout", "stress", "tired"],
+    "description": "Provides low-admin founder support recommendations without exposing private emotional details by default.",
+    "recommended_action": "Recommend a tactical mentor session and a low-admin weekly focus plan.",
+    "template_type": "booking",
+    "default_recipient": "founder-support@qstp.qa"
+  },
+  {
+    "id": "technical_mentor",
+    "category": "technical",
+    "department": "Technical Mentorship",
+    "title": "Technical Mentor Routing",
+    "triggers": ["technical", "deployment", "security", "data", "backend", "model", "ai", "prototype"],
+    "description": "Routes founders to technical mentors for build, deployment, data, security, AI, and product architecture support.",
+    "recommended_action": "Book a technical mentorship session with a pre-call architecture summary.",
+    "template_type": "booking",
+    "default_recipient": "technical-mentors@qstp.qa"
+  }
+]

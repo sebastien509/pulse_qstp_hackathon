@@ -1,0 +1,187 @@
+export const demoStartup = {
+  id: 1,
+  name: 'AquaSense AI',
+  founder: 'Sara Ahmed',
+  founder_email: 'sara@aquasense.ai',
+  sector: 'Water / Climate',
+  stage: 'Pilot Validation',
+};
+
+export const sessionExperience = {
+  brand: { name: 'Pulse', mark: 'P', logo_url: null },
+  startup: demoStartup,
+  opening: {
+    title: 'Welcome back to Pulse.',
+    subtitle: 'A five-minute founder session for calm, clarity, and weekly progress.',
+    instructions: [
+      'Find a quiet position and lower your shoulders.',
+      'Pulse will guide the pace. You only need to speak naturally.',
+      'Private reflections stay protected. QSTP receives structured support signals only.',
+    ],
+  },
+  stages: [
+    {
+      id: 'arrival',
+      label: 'Arrival',
+      kind: 'instruction',
+      prompt: 'Before we begin, take a moment to arrive.',
+      subtext: 'No forms. No pressure. Just a reset for the week.',
+      emotion: 'calm',
+      voice_style: 'warm',
+      palette: ['#020617', '#312e81', '#0f766e'],
+      icon: 'sparkles',
+      captures: ['session readiness', 'privacy mode'],
+      duration: 10,
+    },
+    {
+      id: 'breathing_1',
+      label: 'Breathing Reset',
+      kind: 'exercise',
+      prompt: 'Breathe in for four. Hold softly. Breathe out slowly.',
+      subtext: 'Let the week become quieter before we talk about progress.',
+      emotion: 'calm',
+      voice_style: 'breath',
+      palette: ['#07111f', '#075985', '#67e8f9'],
+      icon: 'heart',
+      captures: ['energy baseline', 'stress baseline'],
+      duration: 30,
+    },
+    {
+      id: 'proud',
+      label: 'Reflection',
+      kind: 'question',
+      prompt: 'What is one thing you are proud of this week?',
+      subtext: 'Start with the win, even if it feels small.',
+      emotion: 'warm',
+      voice_style: 'warm',
+      palette: ['#111827', '#be185d', '#fda4af'],
+      icon: 'sunrise',
+      captures: ['confidence', 'positive momentum', 'founder morale'],
+      sub_questions: ['What made this meaningful?', 'Did anyone on the team help make it happen?'],
+    },
+    {
+      id: 'business_progress',
+      label: 'Startup Progress',
+      kind: 'question',
+      prompt: 'What moved forward in the startup this week?',
+      subtext: 'Product, customers, team, funding, partnerships — anything that moved.',
+      emotion: 'focus',
+      voice_style: 'focus',
+      palette: ['#020617', '#4c1d95', '#22d3ee'],
+      icon: 'target',
+      captures: ['milestones', 'traction', 'product progress', 'execution velocity'],
+      sub_questions: ['Did you ship anything?', 'Did a customer or partner move forward?', 'Any product milestone completed?'],
+    },
+    {
+      id: 'kpi_update',
+      label: 'KPI Signals',
+      kind: 'question',
+      prompt: 'Did revenue, funding, pilots, partnerships, headcount, or runway change?',
+      subtext: 'You can answer naturally. Pulse will structure the numbers.',
+      emotion: 'active',
+      voice_style: 'focus',
+      palette: ['#0f172a', '#065f46', '#84cc16'],
+      icon: 'activity',
+      captures: ['MRR', 'funding', 'POCs', 'headcount', 'runway', 'partnerships'],
+      sub_questions: ['Any new paid customer or pilot?', 'Any new hire?', 'Any funding or grant update?'],
+    },
+    {
+      id: 'impact_update',
+      label: 'Impact',
+      kind: 'question',
+      prompt: 'Did your startup create social, economic, or environmental impact this week?',
+      subtext: 'Jobs, access, empowerment, emissions, water, education, health, or local value.',
+      emotion: 'impact',
+      voice_style: 'warm',
+      palette: ['#052e16', '#0f766e', '#5eead4'],
+      icon: 'leaf',
+      captures: ['QNV2030 alignment', 'jobs created', 'economic empowerment', 'environmental impact'],
+      sub_questions: ['Who benefited?', 'Can we estimate the number of people, liters, kg, jobs, or savings?', 'Which priority sector does this support?'],
+    },
+    {
+      id: 'blocker',
+      label: 'Support Need',
+      kind: 'question',
+      prompt: 'What feels blocked, heavy, or unclear right now?',
+      subtext: 'This helps Pulse route the right QSTP support without extra admin.',
+      emotion: 'care',
+      voice_style: 'calm',
+      palette: ['#1e1b4b', '#7c2d12', '#fb7185'],
+      icon: 'shield',
+      captures: ['risk', 'support urgency', 'department routing', 'founder load'],
+      sub_questions: ['Is the blocker commercial, legal, funding, technical, hiring, or personal capacity?', 'What would reduce pressure fastest?'],
+    },
+    {
+      id: 'commitment',
+      label: 'Next Focus',
+      kind: 'question',
+      prompt: 'What is the one target you want to move forward before next Friday?',
+      subtext: 'Pulse will turn this into a clear next-step card.',
+      emotion: 'focus',
+      voice_style: 'focus',
+      palette: ['#020617', '#7c3aed', '#f97316'],
+      icon: 'flag',
+      captures: ['weekly goal', 'founder accountability', 'next milestone'],
+      sub_questions: ['What would make next week feel successful?', 'Who needs to help?'],
+    },
+    {
+      id: 'closing_reset',
+      label: 'Closing Reset',
+      kind: 'exercise',
+      prompt: 'One final breath. Let the next step be simple and clear.',
+      subtext: 'Pulse is preparing your insights, handoffs, and founder wins.',
+      emotion: 'restore',
+      voice_style: 'breath',
+      palette: ['#020617', '#0e7490', '#c4b5fd'],
+      icon: 'sparkles',
+      captures: ['session closure', 'readiness signal'],
+      duration: 20,
+    },
+  ],
+  demo_transcript: 'This week we closed a $5k pilot with a facility partner, hired one intern, and we are struggling to get introductions to municipal water stakeholders. We also monitored 20,000 liters of water and believe this can reduce testing costs for underserved communities. I feel excited but stretched because I am handling product, sales, and partner follow-ups myself.',
+};
+
+export const defaultTranscript = sessionExperience.demo_transcript;
+export const ritualQuestions = sessionExperience.stages;
+
+export const mockAIResult = {
+  mental: {
+    mood: 'Motivated but stretched', energy_score: 72, stress_score: 48, confidence_score: 81,
+    founder_summary: 'You made meaningful progress this week, but partnership uncertainty may be adding pressure.',
+    qstp_summary: 'Founder appears motivated and would benefit from focused BD support to reduce operational pressure.'
+  },
+  business_kpis: { revenue_mrr: 5000, weekly_revenue: 5000, pocs_signed: 1, pocs_converted: 0, headcount_total: 4, hires_this_week: 1 },
+  impact_kpis: { safe_water_liters_provided: 20000, social_impact_score: 72, economic_impact_score: 66, environmental_impact_score: 84, qnv2030_alignment_score: 88 },
+  derived_scores: { health_score: 84, momentum_score: 91, risk_score: 42, impact_score: 86, growth_score: 79, support_urgency_score: 78 },
+  insights: [
+    { type: 'growth', title: 'Commercial momentum detected', summary: 'AquaSense closed a paid pilot and is ready for stakeholder introductions.', severity: 'positive' },
+    { type: 'support', title: 'BD support can unlock the next step', summary: 'Municipal stakeholder access is the clearest blocker.', severity: 'medium' },
+    { type: 'impact', title: 'Strong QNV2030 alignment', summary: 'The update links to water access, sustainability, and local resilience.', severity: 'positive' },
+  ],
+  founder_next_steps: [
+    { title: 'Prepare one-page partnership brief', action_type: 'report', priority: 'High', why: 'Makes QSTP intros easier and faster.' },
+    { title: 'Request QSTP BD intro', action_type: 'email', priority: 'High', why: 'Your biggest blocker is municipal stakeholder access.' },
+    { title: 'Book pilot conversion mentor session', action_type: 'booking', priority: 'Medium', why: 'Turn the paid pilot into a longer POC.' },
+  ],
+  qstp_actions: [
+    { title: 'Connect founder with BD team', action_type: 'department_referral', department: 'Business Development', priority: 'High' },
+    { title: 'Generate internal memo', action_type: 'report', department: 'Incubation Team', priority: 'Medium' },
+    { title: 'Send partnership brief template', action_type: 'resource', department: 'Founder Support', priority: 'Medium' },
+  ],
+  badges: [
+    { title: 'Paid Pilot Closed', category: 'Revenue', tone: 'emerald' },
+    { title: 'Impact Signal', category: 'Impact', tone: 'cyan' },
+    { title: 'Calm Execution', category: 'Wellbeing', tone: 'violet' },
+  ]
+};
+
+export const startups = [
+  { id: 1, name: 'AquaSense AI', founder: 'Sara Ahmed', sector: 'Water / Climate', stage: 'Pilot Validation', status: 'High Momentum', health: 84, momentum: 91, risk: 42, impact: 86, need: 'BD intros' },
+  { id: 2, name: 'MedRoute', founder: 'Omar Khalid', sector: 'HealthTech', stage: 'MVP', status: 'Needs Support', health: 64, momentum: 58, risk: 72, impact: 76, need: 'Regulatory support' },
+  { id: 3, name: 'FinPilot', founder: 'Lina Mansour', sector: 'FinTech', stage: 'Revenue', status: 'Stable', health: 78, momentum: 74, risk: 36, impact: 60, need: 'Investor readiness' },
+  { id: 4, name: 'EduBridge', founder: 'Hassan Noor', sector: 'EdTech', stage: 'Pilot', status: 'Low Engagement', health: 55, momentum: 47, risk: 80, impact: 82, need: 'Founder check-in' },
+  { id: 5, name: 'GreenGrid', founder: 'Maha Ali', sector: 'Energy', stage: 'POC', status: 'High Impact', health: 81, momentum: 83, risk: 40, impact: 91, need: 'Grant support' },
+];
+
+export const portfolio = { total_startups: 300, checked_in: 214, completion_rate: 71, support_needed: 42, jobs_created: 386, qnv_alignment: 84 };
+export const resources = [{ title: 'BD Introduction Template' }, { title: 'Impact Report Template' }];
