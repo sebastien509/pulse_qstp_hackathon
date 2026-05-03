@@ -1,5 +1,5 @@
 
-# Pulse by QSTP – Founder Intelligence Demo
+# Pulse by InthraOS – Founder Intelligence Demo
 
 Pulse is a founder intelligence demo built for QSTP. It turns a short founder session into structured startup KPIs, impact signals, wellbeing insights, badges, and next-step actions for both founders and QSTP teams.
 
